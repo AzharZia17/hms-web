@@ -40,7 +40,7 @@ const img = (
     .replace(/^variants\//, "")
     .replace(/-(white|black|pink|blue|sage-green|gray|beige|ivory)$/, "");
   return {
-    src: `/images/products/${file}${ext}`,
+    src: `/images/products/${file}${ext}${file.includes("floor-drain") ? "?v=2" : ""}`,
     alt,
     width,
     height,

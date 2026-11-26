@@ -15,6 +15,9 @@ const nextConfig: NextConfig = {
     // Responsive breakpoints that match Tailwind sm/md/lg/xl/2xl
     deviceSizes: [390, 640, 768, 1024, 1280, 1536, 1920],
 
+    // Allow ?v= cache-busting query on local images
+    localPatterns: [{ pathname: "/**" }],
+
     // Additional intermediate sizes for fill/responsive images
     imageSizes: [16, 32, 64, 128, 256, 384, 512],
   },
