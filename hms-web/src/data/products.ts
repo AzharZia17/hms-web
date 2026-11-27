@@ -40,7 +40,7 @@ const img = (
     .replace(/^variants\//, "")
     .replace(/-(white|black|pink|blue|sage-green|gray|beige|ivory)$/, "");
   return {
-    src: `/images/products/${file}${ext}${file.includes("floor-drain") ? "?v=2" : ""}`,
+    src: `/images/products/${file}${ext}${/floor-drain|wall-shower/.test(file) ? "?v=2" : ""}`,
     alt,
     width,
     height,
@@ -205,17 +205,17 @@ export const products: Product[] = [
     category: "mixers",
     summary: "Four-handle wall mixer combining a spout and an upper outlet for bath and shower use.",
     images: [
-      img("variants/wall-shower-white", "White Wall Shower with four HMS-branded handles", 930, 1692),
+      img("variants/wall-shower-white", "White Wall Shower with four HMS-branded handles", 821, 1916),
     ],
     colorImages: {
-      "White": img("variants/wall-shower-white", "White Wall Shower", 930, 1692),
-      "Black": img("variants/wall-shower-black", "Black Wall Shower", 929, 1693),
-      "Pink": img("variants/wall-shower-pink", "Pink Wall Shower", 929, 1693),
-      "Blue": img("variants/wall-shower-blue", "Blue Wall Shower", 929, 1693),
-      "Sage Green": img("variants/wall-shower-sage-green", "Sage Green Wall Shower", 929, 1693),
-      "Gray": img("variants/wall-shower-gray", "Gray Wall Shower", 929, 1693),
-      "Beige": img("variants/wall-shower-beige", "Beige Wall Shower", 929, 1693),
-      "Ivory": img("variants/wall-shower-ivory", "Ivory Wall Shower", 930, 1692),
+      "White": img("variants/wall-shower-white", "White Wall Shower", 821, 1916),
+      "Black": img("variants/wall-shower-black", "Black Wall Shower", 821, 1916),
+      "Pink": img("variants/wall-shower-pink", "Pink Wall Shower", 821, 1916),
+      "Blue": img("variants/wall-shower-blue", "Blue Wall Shower", 821, 1916),
+      "Sage Green": img("variants/wall-shower-sage-green", "Sage Green Wall Shower", 821, 1916),
+      "Gray": img("variants/wall-shower-gray", "Gray Wall Shower", 821, 1916),
+      "Beige": img("variants/wall-shower-beige", "Beige Wall Shower", 821, 1916),
+      "Ivory": img("variants/wall-shower-ivory", "Ivory Wall Shower", 821, 1916),
     },
     specs: [white, { label: 'Heads', value: 'Four, HMS-Branded' }, { label: 'Mounting', value: 'Wall' }, { label: 'Internal', value: 'With brass mohra' }],
     featured: true,
