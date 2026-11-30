@@ -28,7 +28,7 @@ export default function OurStoryPage() {
             <div className="mt-6 text-center lg:text-left">
               <p className="eyebrow"><T>{"Founder"}</T></p>
               <h2 className="mt-3 text-2xl font-medium sm:text-3xl"><T>{"Haji Muhammad Shafi"}</T></h2>
-              <p className="mt-1 text-sm tracking-wide text-ink-muted"><T>(Late)</T> · <T>(Luna Wale)</T></p>
+              <p className="mt-1 text-[21px] font-bold tracking-wide text-ink-muted"><T>(Late)</T> · <T>(Luna Wale)</T></p>
             </div>
           </Reveal>
 

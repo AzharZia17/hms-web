@@ -40,7 +40,7 @@ const img = (
     .replace(/^variants\//, "")
     .replace(/-(white|black|pink|blue|sage-green|gray|beige|ivory)$/, "");
   return {
-    src: `/images/products/${file}${ext}${/floor-drain|wall-shower/.test(file) ? "?v=2" : ""}`,
+    src: `/images/products/${file}${ext}${/floor-drain|wall-shower/.test(file) ? "?v=3" : ""}`,
     alt,
     width,
     height,
