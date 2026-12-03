@@ -19,16 +19,16 @@ export const site = {
   trademark: "RTM No: 903238",
   parent: "Four Brothers",
   email: env(process.env.NEXT_PUBLIC_CONTACT_EMAIL) ?? "info@hmsplastic.com",
-  address: env(process.env.NEXT_PUBLIC_CONTACT_ADDRESS) ?? "Super Star Road Link, G.T Road, Kangniwala, Gujranwala",
+  address: env(process.env.NEXT_PUBLIC_CONTACT_ADDRESS) ?? "Super Star Road, Link G-T Road, Kangniwala, Gujranwala, Pakistan",
   /** Digits only, with country code, e.g. 923001234567 */
   whatsapp: digits(env(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER)) ?? "923146401606",
   /** Google Maps embed URL (the src of the iframe from Share → Embed a map). */
   mapEmbedUrl:
     env(process.env.NEXT_PUBLIC_MAP_EMBED_URL) ??
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3378.8974421225967!2d74.19307939678951!3d32.12607190000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391f2b908168455b%3A0x647de0336110a435!2sIlmas%20Industry!5e0!3m2!1sen!2s!4v1793477559629!5m2!1sen!2s",
+    "https://www.google.com/maps?q=Super+Star+Road,+Link+G-T+Road,+Kangniwala,+Gujranwala,+Pakistan&z=16&output=embed",
   social: {
-    facebook: env(process.env.NEXT_PUBLIC_SOCIAL_FACEBOOK),
-    instagram: env(process.env.NEXT_PUBLIC_SOCIAL_INSTAGRAM),
+    facebook: env(process.env.NEXT_PUBLIC_SOCIAL_FACEBOOK) ?? "https://www.facebook.com/share/1Dn96UHRmE/",
+    instagram: env(process.env.NEXT_PUBLIC_SOCIAL_INSTAGRAM) ?? "https://www.instagram.com/hmsplastic",
     tiktok: env(process.env.NEXT_PUBLIC_SOCIAL_TIKTOK),
     linkedin: env(process.env.NEXT_PUBLIC_SOCIAL_LINKEDIN),
     youtube: env(process.env.NEXT_PUBLIC_SOCIAL_YOUTUBE),

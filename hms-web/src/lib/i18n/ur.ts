@@ -365,6 +365,6 @@ export const ur: Record<string, string> = {
  "(Late)": "(مرحوم)",
  "(Luna Wale)": "(لُنا والے)",
  "Meet the founder": "بانی سے ملیں",
- "Super Star Road Link, G.T Road, Kangniwala, Gujranwala": "سپر اسٹار روڈ لنک، جی ٹی روڈ، کنگنی والا، گوجرانوالہ",
+  "Super Star Road, Link G-T Road, Kangniwala, Gujranwala, Pakistan": "سپر اسٹار روڈ، لنک جی ٹی روڈ، کنگنی والا، گوجرانوالہ، پاکستان",
  "RTM No: 903238": "آر ٹی ایم نمبر: 903238"
 };
